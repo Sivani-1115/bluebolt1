@@ -1,0 +1,7 @@
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.csproj.AssemblyReference.cache
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.AssemblyInfoInputs.cache
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.AssemblyInfo.cs
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.csproj.CoreCompileInputs.cache
+C:\Users\2408649\source\repos\SPIH\SPIH\obj\Debug\net8.0\SPIH.MvcApplicationPartsAssemblyInfo.cache
